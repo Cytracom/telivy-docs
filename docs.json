@@ -368,6 +368,36 @@
       "source": "/scoring/telivycriteria",
       "destination": "/scoring/grading-criteria",
       "permanent": true
+    },
+    {
+      "source": "/knowledge-base/welcome",
+      "destination": "/getting-started/welcome",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge-base/dark-web-scans",
+      "destination": "/learning-center/dark-web-scans",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge-base/lead-magnet/configure-with-custom-form",
+      "destination": "/products/lead-magnet/configure-with-custom-form",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge-base/external-assessments/add-domains-and-ips",
+      "destination": "/products/external-assessments/add-domains-and-ips",
+      "permanent": true
+    },
+    {
+      "source": "/knowledge-base/release-notes",
+      "destination": "/additional-information/release-notes",
+      "permanent": true
+    },
+    {
+      "source": "/portal/en/kb/articles/open-ports",
+      "destination": "/learning-center/open-ports",
+      "permanent": true
     }
   ],
   "integrations": {
